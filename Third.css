@@ -1,0 +1,67 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body{
+  background-color: antiquewhite;
+}
+.Nav{
+  text-align: center;
+  background-color:#3D352E;
+  color:Antiquewhite;
+}
+
+.Links {
+  list-style: none;
+  padding: 10px 0;
+}
+
+.Links a {
+  color: antiquewhite;
+  text-decoration: none;
+  display: inline-block;
+  padding: 5px 0;
+  font-weight: bold;
+}
+
+.Links a:hover {
+  color: #E07A5F;
+}
+.Par{
+  text-align: center;
+  background-color:#3D352E;
+  color:antiquewhite;
+}
+.Welcome{
+  text-align: center;
+}
+td,th{
+  border: 3px solid black;
+  padding:10px;
+  text-align: center;
+}
+.Study{
+  width:100%;
+  
+}
+.progress-fill{
+  background-color:green;
+  height: 100%;
+  transition: width 0.4s easy;
+}
+.progress{
+  background-color:red;
+  height: 24px;
+  width:100%;
+  overflow: hidden;
+  border-radius:24px;
+}
+#Progress{
+  background-color:#3D352E;
+  text-align: center;
+  padding:10px;
+}
+.letter{
+    color:antiquewhite;
+}
